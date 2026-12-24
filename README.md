@@ -184,6 +184,9 @@ SSH/Docker security via log-based banning.
 ### **CrowdSec**  
 Collaborative threat defense for home networks.
 
+### **[A private CA in an afternoon](https://blog.trstctl.com/a-private-ca-in-an-afternoon)**
+Why the root stays offline, what the issuing CA signs and how clients learn to trust it.
+
 ---
 
 ## Hardware Ideas
